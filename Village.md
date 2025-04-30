@@ -4,7 +4,7 @@ Some areas may be blocked off to the player, until they have a high enough [angl
 
 ### Places of Interest
 * Buildings
-* Stores
+* [Stores](Stores)
 * [NPC](NPCs) Houses
 * Village Square
 * [The League of Anglers](LeagueOfAnglers)

@@ -10,7 +10,7 @@ It will encompass some of my favourite aspects of games I've played in the past:
 * Card battling/ Collecting
 * Cute pixel art
 
-[Game Mechanics](Mechanics)
+See [Game Mechanics](Mechanics)
 
 ### Tech Stack
 * Godot

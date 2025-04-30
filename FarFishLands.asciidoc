@@ -1,0 +1,7 @@
+This will be the area where the player can venture out to catch/ battle fish.
+
+This area will be procedurally generated each day, this will mean different fish can be caught.
+
+If a player loses here they will lose cards and return to the village late at night.
+
+Certain NPCs may spawn here...

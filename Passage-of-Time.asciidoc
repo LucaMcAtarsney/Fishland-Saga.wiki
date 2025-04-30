@@ -1,0 +1,11 @@
+### Passage of Time
+
+* There will be day/night cycles
+* There will be an in game time
+* The player can sleep to skip to the next day
+* There will also be a calendar to keep track of season
+
+### Day/Night Cycle
+The player will wake up at 7am in their house. 
+
+More to come ...

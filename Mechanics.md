@@ -9,3 +9,5 @@
 ### [Quests](Quests)
 
 ### [Friendship](Friendship)
+
+### [Stores](Stores)

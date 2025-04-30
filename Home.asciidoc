@@ -2,4 +2,10 @@
 
 This is a fishing roguelike game I plan on developing over the course of who knows how long!
 
+Tech Stack:
+* Godot
+* Aseprite
+* Ableton
+* Moka pot
+
 

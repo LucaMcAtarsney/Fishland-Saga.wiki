@@ -1,5 +1,5 @@
 The game is comprised of two main areas:
 
-### [The Village](TheVillage)
+### [The Village](Village)
 
 ### [The Far Fish Lands](FarFishLands)

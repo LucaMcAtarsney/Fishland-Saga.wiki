@@ -1,1 +1,3 @@
-[NPCs](NPCs)
+[Home](Home)
+
+[Game Mechanics](Mechanics)

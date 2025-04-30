@@ -5,4 +5,4 @@ The NPCs will live in the village, they can be talked to and befriended (this wi
 * Shop keepers (own shops)
 * Anglers (can be battled)
 * Far anglers (anglers that may appear in the far fish lands)
-* The Captains (bosses)
+* Captains (bosses)

@@ -1,4 +1,3 @@
-### Time
 * There will be day/night cycles
 * There will be an in game time
 * The player can sleep to skip to the next day

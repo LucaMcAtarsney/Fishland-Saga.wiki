@@ -1,4 +1,4 @@
-The NPCs will live in the village, they can be talked to and befriended (this will open up quests and new dialogue).
+The NPCs will live in the village, they can be talked to and [befriended](Friendship) (this will open up quests and new dialogue).
 
 ### NPC Archetypes
 * Regular NPCs

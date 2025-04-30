@@ -1,4 +1,4 @@
-In the village there are stores where the player can purchase items.
+In the [village](Village) there are stores where the player can purchase items.
 
 These are:
 

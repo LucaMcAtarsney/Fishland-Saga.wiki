@@ -9,5 +9,5 @@ This is a fishing roguelike game I plan on developing over the course of who kno
 * Moka pot
 
 ### Developers
-* Luca McAtarsney (Pentg0n)
+* Pentg0n (Luca McAtarsney)
 

@@ -1,0 +1,11 @@
+This is the core part of the map, where the main story unfolds.
+
+Some areas may be blocked off to the player, until they have a high enough angler level.
+
+### Village Contents
+* Buildings
+* Stores
+* NPC Houses
+* Village Square
+
+

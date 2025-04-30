@@ -1,6 +1,6 @@
 The NPCs will live in the village, they can be talked to and befriended (this will open up quests and new dialogue).
 
-### Classes of NPC
+### NPC Archetypes
 * Regular NPCs
 * Shop keepers (own shops)
 * Anglers (can be battled)

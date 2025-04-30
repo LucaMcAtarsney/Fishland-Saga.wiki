@@ -1,3 +1,3 @@
 ## ><> Game Mechanics ><>
 
-[Home](Home)
+### [Time](Time)

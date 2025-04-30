@@ -1,10 +1,10 @@
-This will be a building where the player can challenge a variety of anglers in battles consecutively with a final angler captain boss.
+This will be a building where the player can consecutively challenge a variety of anglers in battles with a [final captain boss](Captains).
 
 This functions similarly to a slay the spire run.
 
 Items can be picked up along the way. These are lost when run is over.
 
-There will be 4 separate run type difficulties:
+### Run Types
 * Goldfish - happy, easy
 * Piranha - jungle, medium
 * Marlin - sea, harder

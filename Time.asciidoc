@@ -1,9 +1,10 @@
-* There will be day/night cycles
-* There will be an in game time
-* The player can sleep to skip to the next day
-* There will also be a calendar to keep track of season
+### In Game Time
+There will be an in game time...
 
 ### Day/Night Cycle
-The player will wake up at 7am in their house. 
+The player will wake up at 7am in their house. The player can sleep to skip to the next day.
+
+### Seasons
+There will also be a calendar to keep track of season, there will be season specific events/ cards/ fish.
 
 More to come ...
